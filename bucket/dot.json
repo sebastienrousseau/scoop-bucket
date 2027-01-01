@@ -1,5 +1,5 @@
 {
-  "version": "0.2.581",
+  "version": "0.2.583",
   "description": "Declarative dotfiles CLI for macOS, Linux, WSL, and PowerShell.",
   "homepage": "https://github.com/sebastienrousseau/dotfiles",
   "license": "Apache-2.0 OR MIT",
@@ -12,14 +12,14 @@
   },
   "architecture": {
     "64bit": {
-      "url": "https://github.com/sebastienrousseau/dotfiles/releases/download/v0.2.581/dot-0.2.581.zip",
-      "hash": "sha256:0d1d416c8d58b86b1146ee52af6ce8e57c405d3a15966af8823aaad101bb8699",
-      "extract_dir": "dot-0.2.581"
+      "url": "https://github.com/sebastienrousseau/dotfiles/releases/download/v0.2.583/dot-0.2.583.zip",
+      "hash": "sha256:6e3c4976699454bd348c0f88ac54fe5e4817df88911631528e84667eaf0d2b26",
+      "extract_dir": "dot-0.2.583"
     },
     "arm64": {
-      "url": "https://github.com/sebastienrousseau/dotfiles/releases/download/v0.2.581/dot-0.2.581.zip",
-      "hash": "sha256:0d1d416c8d58b86b1146ee52af6ce8e57c405d3a15966af8823aaad101bb8699",
-      "extract_dir": "dot-0.2.581"
+      "url": "https://github.com/sebastienrousseau/dotfiles/releases/download/v0.2.583/dot-0.2.583.zip",
+      "hash": "sha256:6e3c4976699454bd348c0f88ac54fe5e4817df88911631528e84667eaf0d2b26",
+      "extract_dir": "dot-0.2.583"
     }
   },
   "bin": [
